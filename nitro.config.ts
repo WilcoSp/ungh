@@ -23,7 +23,7 @@ export default defineConfig({
         isr: 60 * 60 * 6, // 6 hours
         headers: { "access-control-max-age": "21600" }, // 6 hours
       },
-      "/repos/*/*/releases": {
+      "/repos/:owner/:repo/releases": {
         isr: {
           allowQuery: ["page"],
           passQuery: true,
